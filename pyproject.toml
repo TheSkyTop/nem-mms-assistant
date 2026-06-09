@@ -1,0 +1,18 @@
+[project]
+name = "nem-mms-assistant"
+version = "0.1.0"
+description = "Browser and CLI assistant for AEMO NEM MMS data."
+requires-python = ">=3.10"
+dependencies = [
+  "pandas>=2.2",
+  "pyarrow>=17",
+]
+
+[project.scripts]
+nem-mms-assistant = "nem_dispatch_prices.cli:main"
+nem-mms-assistant-gui = "nem_dispatch_prices.gui:main"
+nem-mms-assistant-web = "nem_dispatch_prices.web:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
